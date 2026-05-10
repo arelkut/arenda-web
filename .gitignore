@@ -1,29 +1,52 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.eggs/
-*.egg
-.venv/
-venv/
-env/
-.env
+```
+# Android build outputs
+build/
+.gradle/
+*/build/
 
-# Node
-node_modules/
-dist/
-.vite/
-
-# IDE
-.vscode/
+# Android studio files
 .idea/
-*.swp
-*.swo
+*.iml
+*.iws
+*.log
 
-# OS
+# Android specific
+*.ap_
+*.aab
+*.apk
+*.dex
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Build
-build/
-*.log
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Python related (if present in Android project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Node.js related (if present in Android project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage/
+```
