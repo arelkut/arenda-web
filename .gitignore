@@ -1,29 +1,46 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.eggs/
-*.egg
-.venv/
-venv/
-env/
-.env
-
-# Node
+```
+# Dependencies
 node_modules/
-dist/
-.vite/
+node_modules/
 
-# IDE
+# Build outputs
+build/
+dist/
+target/
+
+# Mobile app specific
+.mobile/
+.expo/
+.npm/
+
+# Android specific
+android-app/app/build/
+android-app/.gradle/
+*.apk
+*.aab
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Build
-build/
+# Logs
 *.log
+
+# Python (if any Python files exist in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+```

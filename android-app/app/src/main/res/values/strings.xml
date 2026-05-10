@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Аренда</string>
+    
+    <!-- Login -->
+    <string name="login_title">Вход в систему</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="login_no_account">Нет аккаунта?</string>
+    <string name="login_register">Зарегистрироваться</string>
+    <string name="login_error">Ошибка входа</string>
+    
+    <!-- Register -->
+    <string name="register_title">Регистрация</string>
+    <string name="register_name">ФИО</string>
+    <string name="register_phone">Телефон</string>
+    <string name="register_confirm_password">Подтвердите пароль</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="register_have_account">Уже есть аккаунт?</string>
+    <string name="register_login">Войти</string>
+    <string name="register_success">Регистрация успешна</string>
+    <string name="register_error">Ошибка регистрации</string>
+    <string name="register_password_mismatch">Пароли не совпадают</string>
+    
+    <!-- Main Navigation -->
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_notifications">Уведомления</string>
+    <string name="nav_profile">Профиль</string>
+    
+    <!-- Catalog -->
+    <string name="catalog_title">Каталог товаров</string>
+    <string name="catalog_search">Поиск...</string>
+    <string name="catalog_filter">Фильтр</string>
+    <string name="catalog_empty">Товары не найдены</string>
+    <string name="catalog_loading">Загрузка...</string>
+    
+    <!-- Product -->
+    <string name="product_price">Цена:</string>
+    <string name="product_description">Описание</string>
+    <string name="product_contact">Связаться</string>
+    <string name="product_add_favorite">В избранное</string>
+    <string name="product_remove_favorite">Удалить из избранного</string>
+    
+    <!-- Favorites -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Нет избранных товаров</string>
+    
+    <!-- Notifications -->
+    <string name="notifications_title">Уведомления</string>
+    <string name="notifications_empty">Нет новых уведомлений</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_name">Имя</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_phone">Телефон</string>
+    <string name="profile_role">Роль</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_logout">Выйти</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_about">О приложении</string>
+    
+    <!-- Common -->
+    <string name="common_cancel">Отмена</string>
+    <string name="common_ok">OK</string>
+    <string name="common_error">Ошибка</string>
+    <string name="common_success">Успешно</string>
+    <string name="common_loading">Загрузка...</string>
+</resources>
