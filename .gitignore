@@ -1,46 +1,52 @@
 ```
-# Dependencies
-node_modules/
-node_modules/
-
-# Build outputs
+# Android build outputs
 build/
-dist/
-target/
+.gradle/
+*/build/
 
-# Mobile app specific
-.mobile/
-.expo/
-.npm/
+# Android studio files
+.idea/
+*.iml
+*.iws
+*.log
 
 # Android specific
-android-app/app/build/
-android-app/.gradle/
-*.apk
+*.ap_
 *.aab
+*.apk
+*.dex
 
-# Environment variables
-.env
-.env.local
-.env.*
+# Local configuration file (sdk path, etc)
+local.properties
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Log Files
+*.log
 
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
+# Environment variables
+.env
+.env.local
+*.env.*
 
-# Python (if any Python files exist in project)
+# Python related (if present in Android project)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
+env/
+venv/
+.venv/
+
+# Node.js related (if present in Android project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage/
 ```
