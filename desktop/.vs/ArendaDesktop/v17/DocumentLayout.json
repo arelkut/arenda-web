@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\realtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\realtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\realtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\realtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\propertydetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\propertydetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\addpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\addpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\addpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\addpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|c:\\users\\adel\\desktop\\arenda\\desktop\\arendadesktop\\windows\\maincatalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|ArendaDesktop\\ArendaDesktop.csproj|solutionrelative:arendadesktop\\windows\\maincatalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Models\\User.cs",
+              "RelativeToolTip": "ArendaDesktop\\Models\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:18:56.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Helpers\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Helpers\\AuthHelper.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Helpers\\AuthHelper.cs",
+              "RelativeToolTip": "ArendaDesktop\\Helpers\\AuthHelper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:12:54.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Services\\ApiService.cs",
+              "RelativeToolTip": "ArendaDesktop\\Services\\ApiService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAuwIwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:12:19.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PropertyDetailsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\PropertyDetailsWindow.xaml",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\PropertyDetailsWindow.xaml",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\PropertyDetailsWindow.xaml",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\PropertyDetailsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T11:48:22.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RegisterWindow.xaml",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T11:46:48.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddPropertyWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AddPropertyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\AddPropertyWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AddPropertyWindow.xaml.cs",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\AddPropertyWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAnwDEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T11:23:18.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RealtorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RealtorWindow.xaml",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\RealtorWindow.xaml",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RealtorWindow.xaml",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\RealtorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T11:19:05.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAPQBAAAAAAAAAAAYwPkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T11:18:53.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddPropertyWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AddPropertyWindow.xaml",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\AddPropertyWindow.xaml",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AddPropertyWindow.xaml",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\AddPropertyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T11:18:34.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RealtorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RealtorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\RealtorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\RealtorWindow.xaml.cs",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\RealtorWindow.xaml.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAYwBgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T11:19:10.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\AdminWindow.xaml",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T11:18:38.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainCatalogWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\MainCatalogWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArendaDesktop\\Windows\\MainCatalogWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Adel\\Desktop\\arenda\\desktop\\ArendaDesktop\\Windows\\MainCatalogWindow.xaml.cs",
+              "RelativeToolTip": "ArendaDesktop\\Windows\\MainCatalogWindow.xaml.cs",
+              "ViewState": "AgIAABUBAAAAAAAAAAA4wDUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T11:18:03.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
